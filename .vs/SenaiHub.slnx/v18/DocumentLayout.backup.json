@@ -1,0 +1,173 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Gustavo\\source\\repos\\SenaiHub\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{5A20B008-F7C6-A02C-2BDC-6012A2F2887E}|SenaiHub\\SenaiHub.csproj|c:\\users\\gustavo\\source\\repos\\senaihub\\senaihub\\applications\\services\\usuarioservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5A20B008-F7C6-A02C-2BDC-6012A2F2887E}|SenaiHub\\SenaiHub.csproj|solutionrelative:senaihub\\applications\\services\\usuarioservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5A20B008-F7C6-A02C-2BDC-6012A2F2887E}|SenaiHub\\SenaiHub.csproj|c:\\users\\gustavo\\source\\repos\\senaihub\\senaihub\\dtos\\usuarios\\lerusuariodto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5A20B008-F7C6-A02C-2BDC-6012A2F2887E}|SenaiHub\\SenaiHub.csproj|solutionrelative:senaihub\\dtos\\usuarios\\lerusuariodto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5A20B008-F7C6-A02C-2BDC-6012A2F2887E}|SenaiHub\\SenaiHub.csproj|c:\\users\\gustavo\\source\\repos\\senaihub\\senaihub\\interfaces\\iusuariorepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5A20B008-F7C6-A02C-2BDC-6012A2F2887E}|SenaiHub\\SenaiHub.csproj|solutionrelative:senaihub\\interfaces\\iusuariorepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5A20B008-F7C6-A02C-2BDC-6012A2F2887E}|SenaiHub\\SenaiHub.csproj|c:\\users\\gustavo\\source\\repos\\senaihub\\senaihub\\dtos\\usuarios\\criarusuariodto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5A20B008-F7C6-A02C-2BDC-6012A2F2887E}|SenaiHub\\SenaiHub.csproj|solutionrelative:senaihub\\dtos\\usuarios\\criarusuariodto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5A20B008-F7C6-A02C-2BDC-6012A2F2887E}|SenaiHub\\SenaiHub.csproj|c:\\users\\gustavo\\source\\repos\\senaihub\\senaihub\\applications\\autenticacao\\criptografarusuario.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5A20B008-F7C6-A02C-2BDC-6012A2F2887E}|SenaiHub\\SenaiHub.csproj|solutionrelative:senaihub\\applications\\autenticacao\\criptografarusuario.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5A20B008-F7C6-A02C-2BDC-6012A2F2887E}|SenaiHub\\SenaiHub.csproj|c:\\users\\gustavo\\source\\repos\\senaihub\\senaihub\\controllers\\usuariocontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5A20B008-F7C6-A02C-2BDC-6012A2F2887E}|SenaiHub\\SenaiHub.csproj|solutionrelative:senaihub\\controllers\\usuariocontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5A20B008-F7C6-A02C-2BDC-6012A2F2887E}|SenaiHub\\SenaiHub.csproj|c:\\users\\gustavo\\source\\repos\\senaihub\\senaihub\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5A20B008-F7C6-A02C-2BDC-6012A2F2887E}|SenaiHub\\SenaiHub.csproj|solutionrelative:senaihub\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5A20B008-F7C6-A02C-2BDC-6012A2F2887E}|SenaiHub\\SenaiHub.csproj|c:\\users\\gustavo\\source\\repos\\senaihub\\senaihub\\applications\\regras\\validar.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5A20B008-F7C6-A02C-2BDC-6012A2F2887E}|SenaiHub\\SenaiHub.csproj|solutionrelative:senaihub\\applications\\regras\\validar.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5A20B008-F7C6-A02C-2BDC-6012A2F2887E}|SenaiHub\\SenaiHub.csproj|c:\\users\\gustavo\\source\\repos\\senaihub\\senaihub\\repositories\\usuariorepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5A20B008-F7C6-A02C-2BDC-6012A2F2887E}|SenaiHub\\SenaiHub.csproj|solutionrelative:senaihub\\repositories\\usuariorepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 8,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "UsuarioRepository.cs",
+              "DocumentMoniker": "C:\\Users\\Gustavo\\source\\repos\\SenaiHub\\SenaiHub\\Repositories\\UsuarioRepository.cs",
+              "RelativeDocumentMoniker": "SenaiHub\\Repositories\\UsuarioRepository.cs",
+              "ToolTip": "C:\\Users\\Gustavo\\source\\repos\\SenaiHub\\SenaiHub\\Repositories\\UsuarioRepository.cs",
+              "RelativeToolTip": "SenaiHub\\Repositories\\UsuarioRepository.cs",
+              "ViewState": "AgIAACAAAAAAAAAAAAAIwCoAAABnAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-05T22:08:50.071Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Validar.cs",
+              "DocumentMoniker": "C:\\Users\\Gustavo\\source\\repos\\SenaiHub\\SenaiHub\\Applications\\Regras\\Validar.cs",
+              "RelativeDocumentMoniker": "SenaiHub\\Applications\\Regras\\Validar.cs",
+              "ToolTip": "C:\\Users\\Gustavo\\source\\repos\\SenaiHub\\SenaiHub\\Applications\\Regras\\Validar.cs",
+              "RelativeToolTip": "SenaiHub\\Applications\\Regras\\Validar.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-05T22:07:23.707Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\Gustavo\\source\\repos\\SenaiHub\\SenaiHub\\Program.cs",
+              "RelativeDocumentMoniker": "SenaiHub\\Program.cs",
+              "ToolTip": "C:\\Users\\Gustavo\\source\\repos\\SenaiHub\\SenaiHub\\Program.cs",
+              "RelativeToolTip": "SenaiHub\\Program.cs",
+              "ViewState": "AgIAABgAAAAAAAAAAAAAACwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-05T22:04:22.617Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "UsuarioController.cs",
+              "DocumentMoniker": "C:\\Users\\Gustavo\\source\\repos\\SenaiHub\\SenaiHub\\Controllers\\UsuarioController.cs",
+              "RelativeDocumentMoniker": "SenaiHub\\Controllers\\UsuarioController.cs",
+              "ToolTip": "C:\\Users\\Gustavo\\source\\repos\\SenaiHub\\SenaiHub\\Controllers\\UsuarioController.cs",
+              "RelativeToolTip": "SenaiHub\\Controllers\\UsuarioController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAADcAAAAZAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-05T21:46:47.483Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "CriptografarUsuario.cs",
+              "DocumentMoniker": "C:\\Users\\Gustavo\\source\\repos\\SenaiHub\\SenaiHub\\Applications\\Autenticacao\\CriptografarUsuario.cs",
+              "RelativeDocumentMoniker": "SenaiHub\\Applications\\Autenticacao\\CriptografarUsuario.cs",
+              "ToolTip": "C:\\Users\\Gustavo\\source\\repos\\SenaiHub\\SenaiHub\\Applications\\Autenticacao\\CriptografarUsuario.cs",
+              "RelativeToolTip": "SenaiHub\\Applications\\Autenticacao\\CriptografarUsuario.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-30T22:58:31.654Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "CriarUsuarioDTO.cs",
+              "DocumentMoniker": "C:\\Users\\Gustavo\\source\\repos\\SenaiHub\\SenaiHub\\DTOs\\Usuarios\\CriarUsuarioDTO.cs",
+              "RelativeDocumentMoniker": "SenaiHub\\DTOs\\Usuarios\\CriarUsuarioDTO.cs",
+              "ToolTip": "C:\\Users\\Gustavo\\source\\repos\\SenaiHub\\SenaiHub\\DTOs\\Usuarios\\CriarUsuarioDTO.cs",
+              "RelativeToolTip": "SenaiHub\\DTOs\\Usuarios\\CriarUsuarioDTO.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAuAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-30T22:50:29.132Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "IUsuarioRepository.cs",
+              "DocumentMoniker": "C:\\Users\\Gustavo\\source\\repos\\SenaiHub\\SenaiHub\\Interfaces\\IUsuarioRepository.cs",
+              "RelativeDocumentMoniker": "SenaiHub\\Interfaces\\IUsuarioRepository.cs",
+              "ToolTip": "C:\\Users\\Gustavo\\source\\repos\\SenaiHub\\SenaiHub\\Interfaces\\IUsuarioRepository.cs",
+              "RelativeToolTip": "SenaiHub\\Interfaces\\IUsuarioRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAiAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-30T22:27:38.35Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "LerUsuarioDTO.cs",
+              "DocumentMoniker": "C:\\Users\\Gustavo\\source\\repos\\SenaiHub\\SenaiHub\\DTOs\\Usuarios\\LerUsuarioDTO.cs",
+              "RelativeDocumentMoniker": "SenaiHub\\DTOs\\Usuarios\\LerUsuarioDTO.cs",
+              "ToolTip": "C:\\Users\\Gustavo\\source\\repos\\SenaiHub\\SenaiHub\\DTOs\\Usuarios\\LerUsuarioDTO.cs",
+              "RelativeToolTip": "SenaiHub\\DTOs\\Usuarios\\LerUsuarioDTO.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAqwAcAAAATAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-30T22:10:21.901Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "UsuarioService.cs",
+              "DocumentMoniker": "C:\\Users\\Gustavo\\source\\repos\\SenaiHub\\SenaiHub\\Applications\\Services\\UsuarioService.cs",
+              "RelativeDocumentMoniker": "SenaiHub\\Applications\\Services\\UsuarioService.cs",
+              "ToolTip": "C:\\Users\\Gustavo\\source\\repos\\SenaiHub\\SenaiHub\\Applications\\Services\\UsuarioService.cs",
+              "RelativeToolTip": "SenaiHub\\Applications\\Services\\UsuarioService.cs",
+              "ViewState": "AgIAADsAAAAAAAAAAIA6wEYAAAA0AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-30T21:45:43.472Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
